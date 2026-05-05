@@ -36,10 +36,6 @@ export function ReservationCTA() {
             Private Dining
           </span>
         </div>
-        <p className="text-cream/50 text-base md:text-lg font-light max-w-2xl mx-auto mb-12">
-          Whether it&apos;s an intimate dinner for two or a private gathering,
-          our team is here to craft an unforgettable evening for you.
-        </p>
 
         {/* Quick Info */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-14 max-w-2xl mx-auto">
@@ -64,7 +60,7 @@ export function ReservationCTA() {
           <div className="flex flex-col items-center gap-2 p-4">
             <Phone className="text-gold/60" size={22} />
             <span className="text-cream/70 text-sm font-light">
-              +60 12-345 6789
+              WhatsApp or call
             </span>
             <span className="text-cream/70 text-sm font-light">
               Daily reservations
@@ -75,7 +71,7 @@ export function ReservationCTA() {
         {/* CTAs */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
-            href="https://wa.me/60123456789?text=Hi%20Kamiya%2C%20I%20would%20like%20to%20make%20a%20reservation."
+            href="https://wa.me/60321268998?text=Hi%20Kamiya%2C%20I%20would%20like%20to%20make%20a%20reservation."
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 px-8 py-4 bg-[#25D366] text-white text-sm tracking-[0.15em] uppercase hover:bg-[#20BD5A] transition-all duration-300 w-full sm:w-auto justify-center"
@@ -84,7 +80,7 @@ export function ReservationCTA() {
             Reserve via WhatsApp
           </a>
           <a
-            href="tel:+60123456789"
+            href="tel:+60321268998"
             className="flex items-center gap-3 px-8 py-4 border border-gold/40 text-gold text-sm tracking-[0.15em] uppercase hover:bg-gold hover:text-background transition-all duration-500 w-full sm:w-auto justify-center"
           >
             <Phone size={18} />

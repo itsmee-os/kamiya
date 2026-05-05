@@ -8,28 +8,28 @@ const menuItems = [
     japanese: "ウニ軍艦寿司",
     description: "Generously stuffed with premium sea urchin, atop seasoned shari rice, wrapped in crisp nori",
     image: "https://image.eatencdn.com/image/d8b3b8a0-a1e5-411a-8850-e1f4fb58e056/image.jpg",
-    badge: "★ 7.8",
+    badge: "Signature",
   },
   {
     name: "Shake Nigiri Sushi",
     japanese: "鮭握り寿司",
     description: "Silky fresh salmon over hand-pressed sushi rice — a timeless Japanese classic",
     image: "https://image.eatencdn.com/image/9f077c72-1918-4a0d-a4b9-677098e357de/image.jpg",
-    badge: "★ 6.8",
+    badge: "Signature",
   },
   {
     name: "Shake Sashimi",
     japanese: "鮭刺身",
     description: "Thick-cut premium salmon, served the traditional way — pure and unfussed",
     image: "https://image.eatencdn.com/image/e6c2507f-e172-4e84-af6d-1fce89a792c6/image.jpg",
-    badge: "★ 7.5",
+    badge: "Chef's Pick",
   },
   {
     name: "Salmon Teriyaki",
     japanese: "サーモン照り焼き",
     description: "Glazed salmon fillet with a rich teriyaki sauce, served with steamed rice and sides",
     image: "https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?w=600&q=80",
-    badge: "Chef&apos;s Pick",
+    badge: "Chef's Pick",
   },
 ];
 
@@ -56,10 +56,6 @@ export function MenuPreview() {
               Signature
             </span>
           </div>
-          <p className="mt-6 text-cream/50 text-base md:text-lg font-light max-w-2xl mx-auto">
-            Each dish is a testament to the art of Japanese cuisine — meticulously
-            sourced, thoughtfully prepared, and beautifully presented.
-          </p>
         </div>
 
         {/* Menu Grid */}
@@ -95,7 +91,7 @@ export function MenuPreview() {
                   <h3 className="text-cream text-lg font-light tracking-wide">
                     {item.name}
                   </h3>
-                  <span className="text-gold text-sm font-light whitespace-nowrap">
+                  <span className="text-[10px] font-light tracking-[0.15em] uppercase px-2 py-0.5 border border-gold/30 text-gold whitespace-nowrap">
                     {item.badge}
                   </span>
                 </div>
